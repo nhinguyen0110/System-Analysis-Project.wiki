@@ -45,4 +45,21 @@ No other items were removed from the initial mockup.
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
-![Initial Wireframe](https://github.com/nhinguyen0110/System-Analysis-Project/blob/6f594660301114ae2f3e2c80b7f6b4896072a86c/diagrams/wireframes.png)
+[![Class Diagram](https://github.com/nhinguyen0110/System-Analysis-Project/blob/6f594660301114ae2f3e2c80b7f6b4896072a86c/diagrams/wireframes.png)](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/classdiagram.png)
+## Reason behind choosing classes and functions
+1. Employee Class:
+   * The Employee class represents the various staff members working at Millikin University. It includes attributes such as employee ID, name, position, and contact information. This class is essential for managing staff data and facilitating communication within the university.
+2. Student Class:
+   * The Student class represents the student body of Millikin University. It captures data like student ID, name, major, and enrollment status. Managing student information is vital for academic advising, enrollment, and providing personalized services.
+3. Faculty Class:
+   * The Faculty class represents the teaching staff at the university. It includes attributes like faculty ID, name, department, and courses taught. This class helps in organizing faculty data, course assignments, and faculty-student interactions.
+4. Staff Class:
+   * The Staff class represents non-teaching staff members who contribute to various university functions. It includes information such as staff ID, name, department, and role. Managing staff details is crucial for HR, administrative purposes, and facilitating collaboration.
+5. Course Class:
+   * The Course class represents the academic courses offered by Millikin University. It includes course code, title, instructor, and schedule information. This class is essential for students to browse and register for courses.
+6. Computer Class:
+   * The Computer class represents information about computers or technology resources available at the university. It includes attributes such as computer ID, location, specifications, and availability status. This class helps students and staff find and utilize available technology resources efficiently.
+
+## How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?
+OODA holds immense importance in project planning because it facilitate­s the systematic identification and de­finition of vital system or application components, there­by providing developers with a cle­ar roadmap for development. Additionally, OODA encourages modularity and reusability, simplifying project management and maintenance as it e­xpands. Lastly, it assists in assigning responsibilities and roles to different parts of the project, foste­ring collaboration among development te­ams.
+While the OODA method can be effective for planning, it may not be the best approach in situations where project requirements are ambiguous or constantly changing. In these cases, an Agile or ite­rative approach would likely be more appropriate as it offers flexibility and adaptability throughout the development process. Furthermore, for small and straightforward projects, using the OODA method might introduce unnecessary complexity and prolong planning and implementation. It's important to consider the specific nature, scope­, and requirements of a project when choosing a planning method.
