@@ -16,19 +16,29 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Enter them here based on your notes
-2. From Monday's class
+1. Navigation: such as a menu or links, to help users find the information or services they are looking for easily.
+2. Search Functionality: Including a search bar allows users to quickly search for specific content or products on the website.
+3. Content Highlights: The homepage should showcase key content or featured products, services, or announcements to grab the visitors' attention and encourage exploration.
+4. Contact Information: Display essential contact information, such as phone numbers, email addresses, or a contact form, to facilitate communication between users and the website's administrators.
 
 <!-- Now we'll add the issues from web to mobile: underscore (_) = italic whatever between, double (__) = bold it or just use the menu -->
 ## Changes made to convert functions
-Add a (quick, few sentences) paragraph explaining the problems converting some parts of the page to a mobile app. This is an important section for your resume because its showing you can both identify and solve an problems.
-
-If the conversion is shown in the wireframe, make sure to reference it (_in the wireframe you can see that we converted the hamburger menu to a hotdog_).
+Converting certain elements of the university's website into a mobile app presents several challenges. One of the primary concerns is ensuring a seamless user experience across different devices and screen sizes. While the website may have been designed with desktop users in mind, the mobile app must adapt to smaller screens without compromising functionality or readability. Additionally, mobile apps require different navigation patterns and interactions compared to websites. Hence, redesigning and optimizing the user interface for touch-based interactions is crucial. Furthermore, integrating features like push notifications, location-based services, and offline functionality, which are common in mobile apps, can be complex and may not have direct counterparts on the website. 
 
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
 ## Items removed from the homepage
-Here we list any items removed due to space restrictions and why they were ("not an essential function")
+1. Large Images and Sliders: They are removed or reduced in size to save screen real estate and improve page load times. They can be considered non-essential as they often don't convey critical information.
+
+2. Excessive Text: Lengthy paragraphs of text might be condensed or relegated to secondary pages to maintain a concise and scannable homepage. This is done to prevent overwhelming users with too much information at once.
+
+3. Secondary Navigation Menus: Some secondary navigation menus or sub-menus may be hidden behind a collapsible menu icon to declutter the homepage. These menus can be considered non-essential because they contain links to less frequently accessed pages.
+
+4. Non-Priority Content: Elements such as event calendars, news feeds, or social media feeds may be removed from the homepage if they are not deemed essential for the immediate needs of mobile users. Users can access these features through dedicated pages or links.
+
+5. Extraneous Widgets and Plugins: Any non-essential widgets, plugins, or third-party integrations that do not directly contribute to the core functionalities of the mobile site might be excluded to enhance page performance and loading speed.
+
+6. Large Embedded Videos: While video content can be engaging, large embedded videos may be omitted from the homepage due to space constraints and to avoid hindering page load times. Instead, links or thumbnails can be provided to access videos on dedicated pages.
 
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
 1. 3 of the 5 "apply now" buttons
