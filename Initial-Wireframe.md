@@ -28,23 +28,17 @@ Converting certain elements of the university's website into a mobile app presen
 <!-- finally we'll add the removed items -->
 <!-- you can combine the 1. list with the * list to get sublists (use 4 spaces to denote the sublist) -->
 ## Items removed from the homepage
-1. Large Images and Sliders: They are removed or reduced in size to save screen real estate and improve page load times. They can be considered non-essential as they often don't convey critical information.
-
-2. Excessive Text: Lengthy paragraphs of text might be condensed or relegated to secondary pages to maintain a concise and scannable homepage. This is done to prevent overwhelming users with too much information at once.
-
-3. Secondary Navigation Menus: Some secondary navigation menus or sub-menus may be hidden behind a collapsible menu icon to declutter the homepage. These menus can be considered non-essential because they contain links to less frequently accessed pages.
-
-4. Non-Priority Content: Elements such as event calendars, news feeds, or social media feeds may be removed from the homepage if they are not deemed essential for the immediate needs of mobile users. Users can access these features through dedicated pages or links.
-
-5. Extraneous Widgets and Plugins: Any non-essential widgets, plugins, or third-party integrations that do not directly contribute to the core functionalities of the mobile site might be excluded to enhance page performance and loading speed.
-
-6. Large Embedded Videos: While video content can be engaging, large embedded videos may be omitted from the homepage due to space constraints and to avoid hindering page load times. Instead, links or thumbnails can be provided to access videos on dedicated pages.
-
 <!-- see list (1.) new line then 4 spaces and * give you a sublist -->
 1. 3 of the 5 "apply now" buttons
     * Due to the small screen size we only kept the essential so it doesn't seem like we're just shouting at people
-2. the other thing
-    * a reason here
+2. Large Images and Sliders 
+    * They are removed or reduced in size to save screen real estate and improve page load times. They can be considered non-essential as they often don't convey critical information.
+3. Secondary Navigation Menus
+    * Sub-menus are hidden behind a collapsible menu icon to declutter the homepage. These menus can be considered non-essential because they contain links to less frequently accessed pages.
+4. Event calendars, news feeds
+    * These are removed from the homepage as they are not deemed essential for the immediate needs of mobile users. Users can access these features through dedicated pages or links.
+5. Large Embedded Videos
+    * Large embedded videos are omitted from the homepage due to space constraints and to avoid hindering page load times. Instead, links or thumbnails can be provided to access videos on dedicated pages.
 
 No other items were removed from the initial mockup.
 
