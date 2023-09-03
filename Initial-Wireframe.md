@@ -16,7 +16,7 @@ Below is a draft sketch of the UI (wireframe mockup):
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
 ## List of essential functions
 A review of the existing website with feedback from the student body, provided the following 4 essential functions of the homepage.
-1. Navigation: such as a menu or links, to help users find the information or services they are looking for easily.
+1. Navigation: Such as a menu or links, to help users find the information or services they are looking for easily.
 2. Search Functionality: Including a search bar allows users to quickly search for specific content or products on the website.
 3. Content Highlights: The homepage should showcase key content or featured products, services, or announcements to grab the visitors' attention and encourage exploration.
 4. Contact Information: Display essential contact information, such as phone numbers, email addresses, or a contact form, to facilitate communication between users and the website's administrators.
