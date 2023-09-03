@@ -44,4 +44,4 @@ No other items were removed from the initial mockup.
 
 ***
 
-<!-- now you'll add your (draft) class diagram here with the sections referenced in class -->![](https://github.com/nhinguyen0110/System-Analysis-Project/blob/6f594660301114ae2f3e2c80b7f6b4896072a86c/diagrams/wireframes.png)
+<!-- now you'll add your (draft) class diagram here with the sections referenced in class -->![Initial Wireframe](https://github.com/nhinguyen0110/System-Analysis-Project/blob/6f594660301114ae2f3e2c80b7f6b4896072a86c/diagrams/wireframes.png)
