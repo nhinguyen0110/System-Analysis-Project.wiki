@@ -9,8 +9,7 @@
 <!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
-<!-- We'll link to our diagram in the diagrams folder within our repository -->
-![Wireframe for mobile app conversion](https://github.com/RequirementsEngineeringTemplate/System-Analysis-Project/blob/main/diagrams/wireframe_example.jpg)
+![Initial Wireframe](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/wireframes.png)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
 <!-- using 1. and then each other number sets up a numbered list (use * for bullet-points) -->
@@ -45,7 +44,8 @@ No other items were removed from the initial mockup.
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
-[![Class Diagram](https://github.com/nhinguyen0110/System-Analysis-Project/blob/6f594660301114ae2f3e2c80b7f6b4896072a86c/diagrams/wireframes.png)](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/classdiagram.png)
+[![Class Diagram](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/classdiagram.png)
+
 ## Reason behind choosing classes and functions
 1. Employee Class:
    * The Employee class represents the various staff members working at Millikin University. It includes attributes such as employee ID, name, position, and contact information. This class is essential for managing staff data and facilitating communication within the university.
@@ -62,4 +62,5 @@ No other items were removed from the initial mockup.
 
 ## How does this part of OODA, breaking down a project into needed objects and functions, help with planning? When might it not be the planning method & why?
 OODA holds immense importance in project planning because it facilitate­s the systematic identification and de­finition of vital system or application components, there­by providing developers with a cle­ar roadmap for development. Additionally, OODA encourages modularity and reusability, simplifying project management and maintenance as it e­xpands. Lastly, it assists in assigning responsibilities and roles to different parts of the project, foste­ring collaboration among development te­ams.
+
 While the OODA method can be effective for planning, it may not be the best approach in situations where project requirements are ambiguous or constantly changing. In these cases, an Agile or ite­rative approach would likely be more appropriate as it offers flexibility and adaptability throughout the development process. Furthermore, for small and straightforward projects, using the OODA method might introduce unnecessary complexity and prolong planning and implementation. It's important to consider the specific nature, scope­, and requirements of a project when choosing a planning method.
