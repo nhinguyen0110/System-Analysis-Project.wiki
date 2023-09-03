@@ -9,6 +9,7 @@
 <!-- # = heading number (so ### = h3) -->
 # Initial Wireframe sketch
 Below is a draft sketch of the UI (wireframe mockup):
+
 ![Initial Wireframe](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/wireframes.png)
 
 <!-- ## = Heading 2 just like Word but made for websites to render -->
@@ -44,7 +45,7 @@ No other items were removed from the initial mockup.
 ***
 
 <!-- now you'll add your (draft) class diagram here with the sections referenced in class -->
-[![Class Diagram](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/classdiagram.png)
+![Class Diagram](https://github.com/nhinguyen0110/System-Analysis-Project/blob/91ef96219d4c25b4a00fd86fc27fe25018caddd1/diagrams/classdiagram.png)
 
 ## Reason behind choosing classes and functions
 1. Employee Class:
